@@ -1,0 +1,14 @@
+C:\Users\video\source\repos\Account holders\bin\Debug\Account holders.exe.config
+C:\Users\video\source\repos\Account holders\bin\Debug\Account holders.exe
+C:\Users\video\source\repos\Account holders\bin\Debug\Account holders.pdb
+C:\Users\video\source\repos\Account holders\obj\Debug\Account holders.csproj.AssemblyReference.cache
+C:\Users\video\source\repos\Account holders\obj\Debug\Account_holders.Form1.resources
+C:\Users\video\source\repos\Account holders\obj\Debug\Account_holders.Properties.Resources.resources
+C:\Users\video\source\repos\Account holders\obj\Debug\Account holders.csproj.GenerateResource.cache
+C:\Users\video\source\repos\Account holders\obj\Debug\Account holders.csproj.CoreCompileInputs.cache
+C:\Users\video\source\repos\Account holders\obj\Debug\Account holders.exe
+C:\Users\video\source\repos\Account holders\obj\Debug\Account holders.pdb
+C:\Users\video\source\repos\Account holders\obj\Debug\Account holders.exe.config
+C:\Users\video\source\repos\Account holders\bin\Debug\Login Forms.dll
+C:\Users\video\source\repos\Account holders\bin\Debug\Login Forms.pdb
+C:\Users\video\source\repos\Account holders\obj\Debug\Account .EE19E141.Up2Date
